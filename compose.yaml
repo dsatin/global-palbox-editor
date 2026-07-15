@@ -1,0 +1,15 @@
+services:
+  global-palbox-editor:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: local/global-palbox-editor:latest
+    ports:
+      - "8000:8000"
+    environment:
+      PALBOX_AUTO_UPDATE: "1"
+      PALBOX_DEFAULT_SAV: /saves/${PALWORLD_SAV_FILE:-GlobalPalStorage.sav}
+    volumes:
+      - ./runtime/cache:/app/cache:Z
+      - ./runtime/converted:/app/converted:Z
+      - ${PALWORLD_SAVES_DIR:?Set PALWORLD_SAVES_DIR to the directory that contains GlobalPalStorage.sav}:/saves:Z

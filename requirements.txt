@@ -1,0 +1,2 @@
+palworld-save-tools==0.24.0
+pyooz @ git+https://github.com/oMaN-Rod/pyooz.git@9af53d1faaa2f9a7dafe6d6caea117c762dc71d9

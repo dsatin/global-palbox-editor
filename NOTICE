@@ -1,0 +1,13 @@
+Global Palbox Editor includes the following third-party materials:
+
+- `data/palcalc-db.json` is derived from PalCalc data:
+  https://github.com/tylercamp/palcalc
+  PalCalc is distributed under the MIT License.
+
+- `web/assets/` contains Palworld visual assets used by the local editor UI.
+  Palworld names, artwork, and related intellectual property belong to
+  Pocketpair and their respective owners. This repository does not grant any
+  rights in those materials.
+
+The PolyForm Noncommercial license in `LICENSE` applies only to rights held by
+the Global Palbox Editor contributors.
