@@ -213,6 +213,10 @@ def _reset_created_entry(entry: dict, character_id: str) -> None:
     p = params(entry)
     set_name(p, "CharacterID", character_id)
     set_name(p, "UniqueNPCID", "None")
+    # Clear any cosmetic skin inherited from the clone source; otherwise the game
+    # renders the created Pal with the source Pal's skin regardless of CharacterID.
+    set_name(p, "SkinName", "None")
+    p["SkinAppliedCharacterId"] = {"struct_type": "Guid", "struct_id": EMPTY_UUID, "id": None, "value": EMPTY_UUID, "type": "StructProperty"}
     set_enum(p, "Gender", "EPalGenderType", "EPalGenderType::Male")
     set_scalar(p, "NickName", "", "StrProperty")
     set_scalar(p, "FilteredNickName", "", "StrProperty")
